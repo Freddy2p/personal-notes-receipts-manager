@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+
+# Rizzbase encrypted databases
+*.rizz
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment and secret files
+.env
+.env.*
