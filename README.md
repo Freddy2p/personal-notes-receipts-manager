@@ -29,3 +29,40 @@ Current Progress
 Developer
 
 Computer Engineering Student
+University of Uyo
+
+Requirements
+
+- Python 3.12 or later
+- Rizzbase Engine
+
+Installation
+
+Clone this repository:
+   ```bash
+   git clone https://github.com/Freddy2p/personal-notes-receipts-manager.git
+   cd personal-notes-receipts-manager
+   python -m venv .venv
+   python -m pip install -r requirements.txt
+   ```
+
+ Rizzbase Engine Configuration
+
+The Rizzbase Engine must be installed separately from the Python package.
+
+On Windows PowerShell, set the engine path using:
+
+```powershell
+$env:RIZZBASE_BINARY="$env:USERPROFILE\.rizzbase\bin\rizzbase.exe"
+```
+If your engine is installed in a different location, replace the path with the correct location.
+
+Running the Project
+
+Run the program using:
+
+```powershell
+python notes_manager.py
+```
+Enter your database passphrase when prompted.
+
