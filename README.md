@@ -43,6 +43,7 @@ Clone this repository:
    git clone https://github.com/Freddy2p/personal-notes-receipts-manager.git
    cd personal-notes-receipts-manager
    python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
    python -m pip install -r requirements.txt
    ```
 
