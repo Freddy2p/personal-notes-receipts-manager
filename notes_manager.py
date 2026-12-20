@@ -11,7 +11,7 @@ db = Rizzbase(str(database_path), password)
 
 # Create the database if it does not already exist
 if not database_path.exists():
-    db.create("Personal Notes and Receipts Manager")
+    
     print("Database created successfully!")
 
 # Create the database
