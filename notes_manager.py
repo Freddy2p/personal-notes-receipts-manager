@@ -1,11 +1,18 @@
 from getpass import getpass
 from rizzbase import Rizzbase
+from pathlib import Path
 
 # Ask for the database password
 password = getpass("Enter your database passphrase: ")
 
 # Connect to our project database
-db = Rizzbase("./notes_project.rizz", password)
+database_path = Path("./notes_project.rizz")
+db = Rizzbase(str(database_path), password)
+
+# Create the database if it does not already exist
+if not database_path.exists():
+    db.create("Personal Notes and Receipts Manager")
+    print("Database created successfully!")
 
 # Create the database
 #db.create("Personal Notes and Receipts Manager")
