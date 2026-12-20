@@ -64,7 +64,8 @@ Run the program using:
 
 ```powershell
 python notes_manager.py
-On the first run, the program automatically creates the Rizzbase database if it does not already exist. On subsequent runs, it connects to the existing database and reuses the saved personal notes and receipts.
 ```
+On the first run, the program automatically creates the Rizzbase database if it does not already exist. On subsequent runs, it connects to the existing database and reuses the saved personal notes and receipts.
+
 Enter your database passphrase when prompted.
 
