@@ -109,4 +109,5 @@ Empty input validation test passed!
 Please enter a valid number.
 Receipt amount validation test passed!
 Amount must be greater than zero.
+Amount must be greater than zero.
 Zero and negative amount test passed!
