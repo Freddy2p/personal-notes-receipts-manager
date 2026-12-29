@@ -46,6 +46,9 @@ Clone this repository:
 git clone https://github.com/Freddy2p/personal-notes-receipts-manager.git
 cd personal-notes-receipts-manager
 python -m venv .venv
+
+Activate the virtual environment and install the dependencies
+
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 
@@ -94,7 +97,7 @@ Current Progress
 
 Project Status
 
-Core application features and validation tests have been implemented. Final documentation and project review are in progress.
+Core application features, input validation, automated tests, and project documentation have been completed. The project has been tested and uploaded to GitHub.
 
 ## Test Results
 Example test output:
