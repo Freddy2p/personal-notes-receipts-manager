@@ -43,6 +43,7 @@ Installation
 
 Clone this repository:
 
+
 ```bash
 git clone https://github.com/Freddy2p/personal-notes-receipts-manager.git
 cd personal-notes-receipts-manager
@@ -104,6 +105,7 @@ Core application features, input validation, automated tests, and project docume
 ## Test Results
 Example test output:
 
+```text
 Testing input validation...
 Test script is running successfully!
 This field cannot be empty. Please try again.
@@ -113,3 +115,4 @@ Receipt amount validation test passed!
 Amount must be greater than zero.
 Amount must be greater than zero.
 Zero and negative amount test passed!
+```
