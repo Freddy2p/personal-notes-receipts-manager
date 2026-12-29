@@ -44,10 +44,15 @@ Installation
 Clone this repository:
 
 
-```bash
+```powershell
 git clone https://github.com/Freddy2p/personal-notes-receipts-manager.git
 cd personal-notes-receipts-manager
-python -m venv .venv///
+```
+
+Create a virtual environment:
+
+```powershell
+python -m venv .venv
 ```
 Activate the virtual environment and install the dependencies
 
@@ -55,6 +60,7 @@ Activate the virtual environment and install the dependencies
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 ```
+
 Rizzbase Engine Configuration
 
 The Rizzbase Engine must be installed separately from the Python package.
@@ -71,7 +77,9 @@ Running the Project
 
 Run the application using:
 
+```powershell
 python notes_manager.py
+```
 
 Enter your database passphrase when prompted.
 
@@ -81,7 +89,9 @@ Running Tests
 
 Run the automated test script using:
 
+```powershell
 python test_script.py
+```
 
 The test script checks:
 
