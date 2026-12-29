@@ -1,1 +1,1 @@
-rizzbase==1.2.0
+rizzbase==1.3.0
