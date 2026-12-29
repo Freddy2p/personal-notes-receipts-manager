@@ -61,7 +61,9 @@ The Rizzbase Engine must be installed separately from the Python package.
 
 On Windows PowerShell, set the engine path using:
 
+```powershell
 $env:RIZZBASE_BINARY="$env:USERPROFILE\.rizzbase\bin\rizzbase.exe"
+```
 
 If your engine is installed in a different location, replace the path with the correct location.
 
